@@ -1,4 +1,4 @@
-// ame-shell(https://github.com/TatsuyaM2667/ame-shell)の src/cmd/ame-rec.zig から生成。直すときは ame-shell の方を直す
+// SeoritsuOS(https://github.com/TatsuyaM2667/SeoritsuOS)の src/cmd/ame-rec.zig から生成。直すときは SeoritsuOS の方を直す
 const std = @import("std");
 
 const protocols = [_][]const u8{ "protocol/ext-foreign-toplevel-list-v1.xml", "protocol/ext-image-capture-source-v1.xml", "protocol/ext-image-copy-capture-v1.xml", };
